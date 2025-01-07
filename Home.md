@@ -2,6 +2,10 @@
 
 This plugin allows you to translate plugins and even GetSimple CMS directly on your server (provided the language files and directories are writable), as long as the plugins comply with the internationalization guidelines for GetSimple CMS plugins.
 
+## Installation:
+* Upload > Activate
+* Goto Plugins tab sidebar
+
 ![image](https://github.com/user-attachments/assets/4d343862-228e-482f-be5e-1d55bfd3acf9)
 
 ## Plugin functions:
